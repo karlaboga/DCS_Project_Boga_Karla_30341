@@ -34,7 +34,7 @@ public class FLRS1X1 {
 		pn.SetInputFile("PetriInputData\\test3.txt");
 		DataFuzzy p1 = new DataFuzzy();
 		p1.SetName("P1");
-		//p1.SetValue(new Fuzzy(0.1F));
+		p1.SetValue(new Fuzzy(0.1F));
 		pn.PlaceList.add(p1);
 
 		DataFuzzy p2 = new DataFuzzy();
